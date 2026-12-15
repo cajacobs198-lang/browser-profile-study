@@ -1,5 +1,45 @@
 # Browser profile study
 
+## Does Booking.com show different prices on mobile?
+
+**Yes, for four of the eight rates we checked.** On December 15, 2026, we compared desktop and mobile Chrome profiles at three New York hotels. The four lower mobile quotes saved $17–$24 each and carried a “Mobile-only price” label. The other four rates cost the same on both profiles.
+
+We searched for **one room for two adults, February 9–10, 2027**. Both rounds returned the prices below. These are one-night quotes in USD, including displayed mandatory fees and before separately listed taxes. We stopped before checkout.
+
+### What a guest saw at Life Hotel
+
+Look for the bold one-night price in the **Saver** row. The smaller per-night figure leaves out the $35 fee. Click either screenshot to zoom in.
+
+| Desktop · $203 | Mobile · $186 |
+| --- | --- |
+| [<img src="hotels/evidence/life-1-desktop.jpg" width="680" alt="Classic Queen Saver on desktop, $203 including the resort fee">](hotels/evidence/life-1-desktop.jpg) | [<img src="hotels/evidence/life-1-mobile.jpg" width="184" alt="Classic Queen Saver on mobile, $186 with a mobile-only label">](hotels/evidence/life-1-mobile.jpg) |
+
+### All eight comparisons
+
+| Hotel and room | Rate plan | Desktop | Mobile | Mobile savings |
+| --- | --- | ---: | ---: | ---: |
+| Life Hotel · Classic Queen | Saver | $203 | $186 | **$17 (8.4%)** |
+| Life Hotel · Classic Queen | Flexible | $233 | $213 | **$20 (8.6%)** |
+| Life Hotel · Classic Queen | Flexible + Breakfast | $277 | $253 | **$24 (8.7%)** |
+| Pod Times Square · Bunk Pod | Saver | $115 | $115 | $0 |
+| Pod Times Square · Bunk Pod | Flexible | $125 | $125 | $0 |
+| The Jewel · Premier Room | Saver + Extras | $229 | $229 | $0 |
+| The Jewel · Premier Room | Flexible | $244 | $222 | **$22 (9.0%)** |
+| The Jewel · Premier Room | Flexible + Extras | $244 | $244 | $0 |
+
+**Why matching matters.** The Jewel showed a $229 nonrefundable rate first on desktop and a $222 flexible rate first on mobile. Comparing the first offers would suggest a $7 gap. Comparing the same flexible rate shows a $22 gap.
+
+### How to read the evidence
+
+We used fresh signed-out Chrome sessions and reversed the visit order in the second round. We matched room, plan, cancellation policy and payment terms. Eight plans × two profiles × two rounds gave **32 price observations from 12 page visits** in the completed dataset.
+
+These results describe advertised promotions for three selected properties on one stay date. The profiles changed several browser settings together, so the study cannot isolate which setting triggered the offer or estimate how often other travelers will see it.
+
+- [Compare all 12 screenshots side by side](hotels/README.md)
+- [Inspect the 32 observations and timestamps](hotels/observations.csv)
+- [Reproduce the results offline or repeat the live experiment](hotels/README.md#reproduce-the-results)
+
+
 ## Python.org offered different files at the same URL
 
 On December 15, 2026, Chrome opened the [Python downloads page](https://www.python.org/downloads/) 12 times. The primary download followed the operating system in the User-Agent string in **12 of 12 visits**, including all six visits where the browser reported a conflicting platform.
