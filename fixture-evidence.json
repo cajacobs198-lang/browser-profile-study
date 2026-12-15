@@ -1,0 +1,834 @@
+{
+  "target": "local fixture",
+  "captured_at_utc": "2026-12-15T23:12:12.256557+00:00",
+  "browser": "Google Chrome 159.0.8154.58",
+  "summary": {
+    "baseline": {
+      "count": 3,
+      "displayed": {
+        "greeting": "Hello",
+        "agent": "desktop",
+        "navigation": "expanded",
+        "layout": "wide"
+      }
+    },
+    "user-agent": {
+      "count": 3,
+      "displayed": {
+        "greeting": "Hello",
+        "agent": "mobile",
+        "navigation": "expanded",
+        "layout": "wide"
+      }
+    },
+    "language": {
+      "count": 3,
+      "displayed": {
+        "greeting": "Bonjour",
+        "agent": "desktop",
+        "navigation": "expanded",
+        "layout": "wide"
+      }
+    },
+    "client-hint": {
+      "count": 3,
+      "displayed": {
+        "greeting": "Hello",
+        "agent": "desktop",
+        "navigation": "compact",
+        "layout": "wide"
+      }
+    },
+    "telemetry": {
+      "count": 3,
+      "displayed": {
+        "greeting": "Hello",
+        "agent": "desktop",
+        "navigation": "expanded",
+        "layout": "narrow"
+      }
+    }
+  },
+  "samples": [
+    {
+      "round": 1,
+      "case": "baseline",
+      "displayed": {
+        "greeting": "Hello",
+        "agent": "desktop",
+        "navigation": "expanded",
+        "layout": "wide"
+      },
+      "trace": [
+        {
+          "method": "GET",
+          "path": "/",
+          "status": 200,
+          "browser_headers": {
+            "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36",
+            "Accept-Language": "en-US,en;q=0.9",
+            "Sec-CH-UA-Mobile": "?0"
+          },
+          "forwarded_headers": {
+            "User-Agent": "ProfileStudy/Desktop",
+            "Accept-Language": "en-US",
+            "Sec-CH-UA-Mobile": "?0"
+          },
+          "browser_telemetry": null,
+          "forwarded_telemetry": null,
+          "upstream_body_sha256": "e84d93234596996b29a78c9735a5ee89d3e77e70470b028dfa768d3b46974b59"
+        },
+        {
+          "method": "POST",
+          "path": "/telemetry",
+          "status": 200,
+          "browser_headers": {
+            "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36",
+            "Accept-Language": "en-US,en;q=0.9",
+            "Sec-CH-UA-Mobile": "?0"
+          },
+          "forwarded_headers": {
+            "User-Agent": "ProfileStudy/Desktop",
+            "Accept-Language": "en-US",
+            "Sec-CH-UA-Mobile": "?0"
+          },
+          "browser_telemetry": {
+            "viewportWidth": 1200
+          },
+          "forwarded_telemetry": {
+            "viewportWidth": 1200
+          },
+          "upstream_body_sha256": "19cb9b5ff6f950ca5a9ce1681c286bbfbef664bd2c8ea26b32186dbfe7824613"
+        }
+      ]
+    },
+    {
+      "round": 1,
+      "case": "user-agent",
+      "displayed": {
+        "greeting": "Hello",
+        "agent": "mobile",
+        "navigation": "expanded",
+        "layout": "wide"
+      },
+      "trace": [
+        {
+          "method": "GET",
+          "path": "/",
+          "status": 200,
+          "browser_headers": {
+            "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36",
+            "Accept-Language": "en-US,en;q=0.9",
+            "Sec-CH-UA-Mobile": "?0"
+          },
+          "forwarded_headers": {
+            "User-Agent": "ProfileStudy/Mobile",
+            "Accept-Language": "en-US",
+            "Sec-CH-UA-Mobile": "?0"
+          },
+          "browser_telemetry": null,
+          "forwarded_telemetry": null,
+          "upstream_body_sha256": "e84d93234596996b29a78c9735a5ee89d3e77e70470b028dfa768d3b46974b59"
+        },
+        {
+          "method": "POST",
+          "path": "/telemetry",
+          "status": 200,
+          "browser_headers": {
+            "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36",
+            "Accept-Language": "en-US,en;q=0.9",
+            "Sec-CH-UA-Mobile": "?0"
+          },
+          "forwarded_headers": {
+            "User-Agent": "ProfileStudy/Mobile",
+            "Accept-Language": "en-US",
+            "Sec-CH-UA-Mobile": "?0"
+          },
+          "browser_telemetry": {
+            "viewportWidth": 1200
+          },
+          "forwarded_telemetry": {
+            "viewportWidth": 1200
+          },
+          "upstream_body_sha256": "43d9bdd5cfe9eca11b9815fbf99df0990e5ef31f0ccd72ad7264cb88217649ef"
+        }
+      ]
+    },
+    {
+      "round": 1,
+      "case": "language",
+      "displayed": {
+        "greeting": "Bonjour",
+        "agent": "desktop",
+        "navigation": "expanded",
+        "layout": "wide"
+      },
+      "trace": [
+        {
+          "method": "GET",
+          "path": "/",
+          "status": 200,
+          "browser_headers": {
+            "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36",
+            "Accept-Language": "en-US,en;q=0.9",
+            "Sec-CH-UA-Mobile": "?0"
+          },
+          "forwarded_headers": {
+            "User-Agent": "ProfileStudy/Desktop",
+            "Accept-Language": "fr-FR",
+            "Sec-CH-UA-Mobile": "?0"
+          },
+          "browser_telemetry": null,
+          "forwarded_telemetry": null,
+          "upstream_body_sha256": "e84d93234596996b29a78c9735a5ee89d3e77e70470b028dfa768d3b46974b59"
+        },
+        {
+          "method": "POST",
+          "path": "/telemetry",
+          "status": 200,
+          "browser_headers": {
+            "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36",
+            "Accept-Language": "en-US,en;q=0.9",
+            "Sec-CH-UA-Mobile": "?0"
+          },
+          "forwarded_headers": {
+            "User-Agent": "ProfileStudy/Desktop",
+            "Accept-Language": "fr-FR",
+            "Sec-CH-UA-Mobile": "?0"
+          },
+          "browser_telemetry": {
+            "viewportWidth": 1200
+          },
+          "forwarded_telemetry": {
+            "viewportWidth": 1200
+          },
+          "upstream_body_sha256": "4a9844f6796bfef9f77129a8d0d819526da5fce5b5facaec2a5f2390f9e5fff4"
+        }
+      ]
+    },
+    {
+      "round": 1,
+      "case": "client-hint",
+      "displayed": {
+        "greeting": "Hello",
+        "agent": "desktop",
+        "navigation": "compact",
+        "layout": "wide"
+      },
+      "trace": [
+        {
+          "method": "GET",
+          "path": "/",
+          "status": 200,
+          "browser_headers": {
+            "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36",
+            "Accept-Language": "en-US,en;q=0.9",
+            "Sec-CH-UA-Mobile": "?0"
+          },
+          "forwarded_headers": {
+            "User-Agent": "ProfileStudy/Desktop",
+            "Accept-Language": "en-US",
+            "Sec-CH-UA-Mobile": "?1"
+          },
+          "browser_telemetry": null,
+          "forwarded_telemetry": null,
+          "upstream_body_sha256": "e84d93234596996b29a78c9735a5ee89d3e77e70470b028dfa768d3b46974b59"
+        },
+        {
+          "method": "POST",
+          "path": "/telemetry",
+          "status": 200,
+          "browser_headers": {
+            "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36",
+            "Accept-Language": "en-US,en;q=0.9",
+            "Sec-CH-UA-Mobile": "?0"
+          },
+          "forwarded_headers": {
+            "User-Agent": "ProfileStudy/Desktop",
+            "Accept-Language": "en-US",
+            "Sec-CH-UA-Mobile": "?1"
+          },
+          "browser_telemetry": {
+            "viewportWidth": 1200
+          },
+          "forwarded_telemetry": {
+            "viewportWidth": 1200
+          },
+          "upstream_body_sha256": "02c6e15981c11b5412e9dc32a47f3d1378c490c4f9c02e7c1b2e71cfc6e66257"
+        }
+      ]
+    },
+    {
+      "round": 1,
+      "case": "telemetry",
+      "displayed": {
+        "greeting": "Hello",
+        "agent": "desktop",
+        "navigation": "expanded",
+        "layout": "narrow"
+      },
+      "trace": [
+        {
+          "method": "GET",
+          "path": "/",
+          "status": 200,
+          "browser_headers": {
+            "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36",
+            "Accept-Language": "en-US,en;q=0.9",
+            "Sec-CH-UA-Mobile": "?0"
+          },
+          "forwarded_headers": {
+            "User-Agent": "ProfileStudy/Desktop",
+            "Accept-Language": "en-US",
+            "Sec-CH-UA-Mobile": "?0"
+          },
+          "browser_telemetry": null,
+          "forwarded_telemetry": null,
+          "upstream_body_sha256": "e84d93234596996b29a78c9735a5ee89d3e77e70470b028dfa768d3b46974b59"
+        },
+        {
+          "method": "POST",
+          "path": "/telemetry",
+          "status": 200,
+          "browser_headers": {
+            "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36",
+            "Accept-Language": "en-US,en;q=0.9",
+            "Sec-CH-UA-Mobile": "?0"
+          },
+          "forwarded_headers": {
+            "User-Agent": "ProfileStudy/Desktop",
+            "Accept-Language": "en-US",
+            "Sec-CH-UA-Mobile": "?0"
+          },
+          "browser_telemetry": {
+            "viewportWidth": 1200
+          },
+          "forwarded_telemetry": {
+            "viewportWidth": 390
+          },
+          "upstream_body_sha256": "3aef32434bc0b829c1506d377fdda55924368f5134192b04ffbff198a8e3e43a"
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "case": "user-agent",
+      "displayed": {
+        "greeting": "Hello",
+        "agent": "mobile",
+        "navigation": "expanded",
+        "layout": "wide"
+      },
+      "trace": [
+        {
+          "method": "GET",
+          "path": "/",
+          "status": 200,
+          "browser_headers": {
+            "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36",
+            "Accept-Language": "en-US,en;q=0.9",
+            "Sec-CH-UA-Mobile": "?0"
+          },
+          "forwarded_headers": {
+            "User-Agent": "ProfileStudy/Mobile",
+            "Accept-Language": "en-US",
+            "Sec-CH-UA-Mobile": "?0"
+          },
+          "browser_telemetry": null,
+          "forwarded_telemetry": null,
+          "upstream_body_sha256": "e84d93234596996b29a78c9735a5ee89d3e77e70470b028dfa768d3b46974b59"
+        },
+        {
+          "method": "POST",
+          "path": "/telemetry",
+          "status": 200,
+          "browser_headers": {
+            "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36",
+            "Accept-Language": "en-US,en;q=0.9",
+            "Sec-CH-UA-Mobile": "?0"
+          },
+          "forwarded_headers": {
+            "User-Agent": "ProfileStudy/Mobile",
+            "Accept-Language": "en-US",
+            "Sec-CH-UA-Mobile": "?0"
+          },
+          "browser_telemetry": {
+            "viewportWidth": 1200
+          },
+          "forwarded_telemetry": {
+            "viewportWidth": 1200
+          },
+          "upstream_body_sha256": "43d9bdd5cfe9eca11b9815fbf99df0990e5ef31f0ccd72ad7264cb88217649ef"
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "case": "language",
+      "displayed": {
+        "greeting": "Bonjour",
+        "agent": "desktop",
+        "navigation": "expanded",
+        "layout": "wide"
+      },
+      "trace": [
+        {
+          "method": "GET",
+          "path": "/",
+          "status": 200,
+          "browser_headers": {
+            "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36",
+            "Accept-Language": "en-US,en;q=0.9",
+            "Sec-CH-UA-Mobile": "?0"
+          },
+          "forwarded_headers": {
+            "User-Agent": "ProfileStudy/Desktop",
+            "Accept-Language": "fr-FR",
+            "Sec-CH-UA-Mobile": "?0"
+          },
+          "browser_telemetry": null,
+          "forwarded_telemetry": null,
+          "upstream_body_sha256": "e84d93234596996b29a78c9735a5ee89d3e77e70470b028dfa768d3b46974b59"
+        },
+        {
+          "method": "POST",
+          "path": "/telemetry",
+          "status": 200,
+          "browser_headers": {
+            "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36",
+            "Accept-Language": "en-US,en;q=0.9",
+            "Sec-CH-UA-Mobile": "?0"
+          },
+          "forwarded_headers": {
+            "User-Agent": "ProfileStudy/Desktop",
+            "Accept-Language": "fr-FR",
+            "Sec-CH-UA-Mobile": "?0"
+          },
+          "browser_telemetry": {
+            "viewportWidth": 1200
+          },
+          "forwarded_telemetry": {
+            "viewportWidth": 1200
+          },
+          "upstream_body_sha256": "4a9844f6796bfef9f77129a8d0d819526da5fce5b5facaec2a5f2390f9e5fff4"
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "case": "client-hint",
+      "displayed": {
+        "greeting": "Hello",
+        "agent": "desktop",
+        "navigation": "compact",
+        "layout": "wide"
+      },
+      "trace": [
+        {
+          "method": "GET",
+          "path": "/",
+          "status": 200,
+          "browser_headers": {
+            "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36",
+            "Accept-Language": "en-US,en;q=0.9",
+            "Sec-CH-UA-Mobile": "?0"
+          },
+          "forwarded_headers": {
+            "User-Agent": "ProfileStudy/Desktop",
+            "Accept-Language": "en-US",
+            "Sec-CH-UA-Mobile": "?1"
+          },
+          "browser_telemetry": null,
+          "forwarded_telemetry": null,
+          "upstream_body_sha256": "e84d93234596996b29a78c9735a5ee89d3e77e70470b028dfa768d3b46974b59"
+        },
+        {
+          "method": "POST",
+          "path": "/telemetry",
+          "status": 200,
+          "browser_headers": {
+            "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36",
+            "Accept-Language": "en-US,en;q=0.9",
+            "Sec-CH-UA-Mobile": "?0"
+          },
+          "forwarded_headers": {
+            "User-Agent": "ProfileStudy/Desktop",
+            "Accept-Language": "en-US",
+            "Sec-CH-UA-Mobile": "?1"
+          },
+          "browser_telemetry": {
+            "viewportWidth": 1200
+          },
+          "forwarded_telemetry": {
+            "viewportWidth": 1200
+          },
+          "upstream_body_sha256": "02c6e15981c11b5412e9dc32a47f3d1378c490c4f9c02e7c1b2e71cfc6e66257"
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "case": "telemetry",
+      "displayed": {
+        "greeting": "Hello",
+        "agent": "desktop",
+        "navigation": "expanded",
+        "layout": "narrow"
+      },
+      "trace": [
+        {
+          "method": "GET",
+          "path": "/",
+          "status": 200,
+          "browser_headers": {
+            "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36",
+            "Accept-Language": "en-US,en;q=0.9",
+            "Sec-CH-UA-Mobile": "?0"
+          },
+          "forwarded_headers": {
+            "User-Agent": "ProfileStudy/Desktop",
+            "Accept-Language": "en-US",
+            "Sec-CH-UA-Mobile": "?0"
+          },
+          "browser_telemetry": null,
+          "forwarded_telemetry": null,
+          "upstream_body_sha256": "e84d93234596996b29a78c9735a5ee89d3e77e70470b028dfa768d3b46974b59"
+        },
+        {
+          "method": "POST",
+          "path": "/telemetry",
+          "status": 200,
+          "browser_headers": {
+            "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36",
+            "Accept-Language": "en-US,en;q=0.9",
+            "Sec-CH-UA-Mobile": "?0"
+          },
+          "forwarded_headers": {
+            "User-Agent": "ProfileStudy/Desktop",
+            "Accept-Language": "en-US",
+            "Sec-CH-UA-Mobile": "?0"
+          },
+          "browser_telemetry": {
+            "viewportWidth": 1200
+          },
+          "forwarded_telemetry": {
+            "viewportWidth": 390
+          },
+          "upstream_body_sha256": "3aef32434bc0b829c1506d377fdda55924368f5134192b04ffbff198a8e3e43a"
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "case": "baseline",
+      "displayed": {
+        "greeting": "Hello",
+        "agent": "desktop",
+        "navigation": "expanded",
+        "layout": "wide"
+      },
+      "trace": [
+        {
+          "method": "GET",
+          "path": "/",
+          "status": 200,
+          "browser_headers": {
+            "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36",
+            "Accept-Language": "en-US,en;q=0.9",
+            "Sec-CH-UA-Mobile": "?0"
+          },
+          "forwarded_headers": {
+            "User-Agent": "ProfileStudy/Desktop",
+            "Accept-Language": "en-US",
+            "Sec-CH-UA-Mobile": "?0"
+          },
+          "browser_telemetry": null,
+          "forwarded_telemetry": null,
+          "upstream_body_sha256": "e84d93234596996b29a78c9735a5ee89d3e77e70470b028dfa768d3b46974b59"
+        },
+        {
+          "method": "POST",
+          "path": "/telemetry",
+          "status": 200,
+          "browser_headers": {
+            "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36",
+            "Accept-Language": "en-US,en;q=0.9",
+            "Sec-CH-UA-Mobile": "?0"
+          },
+          "forwarded_headers": {
+            "User-Agent": "ProfileStudy/Desktop",
+            "Accept-Language": "en-US",
+            "Sec-CH-UA-Mobile": "?0"
+          },
+          "browser_telemetry": {
+            "viewportWidth": 1200
+          },
+          "forwarded_telemetry": {
+            "viewportWidth": 1200
+          },
+          "upstream_body_sha256": "19cb9b5ff6f950ca5a9ce1681c286bbfbef664bd2c8ea26b32186dbfe7824613"
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "case": "language",
+      "displayed": {
+        "greeting": "Bonjour",
+        "agent": "desktop",
+        "navigation": "expanded",
+        "layout": "wide"
+      },
+      "trace": [
+        {
+          "method": "GET",
+          "path": "/",
+          "status": 200,
+          "browser_headers": {
+            "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36",
+            "Accept-Language": "en-US,en;q=0.9",
+            "Sec-CH-UA-Mobile": "?0"
+          },
+          "forwarded_headers": {
+            "User-Agent": "ProfileStudy/Desktop",
+            "Accept-Language": "fr-FR",
+            "Sec-CH-UA-Mobile": "?0"
+          },
+          "browser_telemetry": null,
+          "forwarded_telemetry": null,
+          "upstream_body_sha256": "e84d93234596996b29a78c9735a5ee89d3e77e70470b028dfa768d3b46974b59"
+        },
+        {
+          "method": "POST",
+          "path": "/telemetry",
+          "status": 200,
+          "browser_headers": {
+            "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36",
+            "Accept-Language": "en-US,en;q=0.9",
+            "Sec-CH-UA-Mobile": "?0"
+          },
+          "forwarded_headers": {
+            "User-Agent": "ProfileStudy/Desktop",
+            "Accept-Language": "fr-FR",
+            "Sec-CH-UA-Mobile": "?0"
+          },
+          "browser_telemetry": {
+            "viewportWidth": 1200
+          },
+          "forwarded_telemetry": {
+            "viewportWidth": 1200
+          },
+          "upstream_body_sha256": "4a9844f6796bfef9f77129a8d0d819526da5fce5b5facaec2a5f2390f9e5fff4"
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "case": "client-hint",
+      "displayed": {
+        "greeting": "Hello",
+        "agent": "desktop",
+        "navigation": "compact",
+        "layout": "wide"
+      },
+      "trace": [
+        {
+          "method": "GET",
+          "path": "/",
+          "status": 200,
+          "browser_headers": {
+            "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36",
+            "Accept-Language": "en-US,en;q=0.9",
+            "Sec-CH-UA-Mobile": "?0"
+          },
+          "forwarded_headers": {
+            "User-Agent": "ProfileStudy/Desktop",
+            "Accept-Language": "en-US",
+            "Sec-CH-UA-Mobile": "?1"
+          },
+          "browser_telemetry": null,
+          "forwarded_telemetry": null,
+          "upstream_body_sha256": "e84d93234596996b29a78c9735a5ee89d3e77e70470b028dfa768d3b46974b59"
+        },
+        {
+          "method": "POST",
+          "path": "/telemetry",
+          "status": 200,
+          "browser_headers": {
+            "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36",
+            "Accept-Language": "en-US,en;q=0.9",
+            "Sec-CH-UA-Mobile": "?0"
+          },
+          "forwarded_headers": {
+            "User-Agent": "ProfileStudy/Desktop",
+            "Accept-Language": "en-US",
+            "Sec-CH-UA-Mobile": "?1"
+          },
+          "browser_telemetry": {
+            "viewportWidth": 1200
+          },
+          "forwarded_telemetry": {
+            "viewportWidth": 1200
+          },
+          "upstream_body_sha256": "02c6e15981c11b5412e9dc32a47f3d1378c490c4f9c02e7c1b2e71cfc6e66257"
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "case": "telemetry",
+      "displayed": {
+        "greeting": "Hello",
+        "agent": "desktop",
+        "navigation": "expanded",
+        "layout": "narrow"
+      },
+      "trace": [
+        {
+          "method": "GET",
+          "path": "/",
+          "status": 200,
+          "browser_headers": {
+            "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36",
+            "Accept-Language": "en-US,en;q=0.9",
+            "Sec-CH-UA-Mobile": "?0"
+          },
+          "forwarded_headers": {
+            "User-Agent": "ProfileStudy/Desktop",
+            "Accept-Language": "en-US",
+            "Sec-CH-UA-Mobile": "?0"
+          },
+          "browser_telemetry": null,
+          "forwarded_telemetry": null,
+          "upstream_body_sha256": "e84d93234596996b29a78c9735a5ee89d3e77e70470b028dfa768d3b46974b59"
+        },
+        {
+          "method": "POST",
+          "path": "/telemetry",
+          "status": 200,
+          "browser_headers": {
+            "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36",
+            "Accept-Language": "en-US,en;q=0.9",
+            "Sec-CH-UA-Mobile": "?0"
+          },
+          "forwarded_headers": {
+            "User-Agent": "ProfileStudy/Desktop",
+            "Accept-Language": "en-US",
+            "Sec-CH-UA-Mobile": "?0"
+          },
+          "browser_telemetry": {
+            "viewportWidth": 1200
+          },
+          "forwarded_telemetry": {
+            "viewportWidth": 390
+          },
+          "upstream_body_sha256": "3aef32434bc0b829c1506d377fdda55924368f5134192b04ffbff198a8e3e43a"
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "case": "baseline",
+      "displayed": {
+        "greeting": "Hello",
+        "agent": "desktop",
+        "navigation": "expanded",
+        "layout": "wide"
+      },
+      "trace": [
+        {
+          "method": "GET",
+          "path": "/",
+          "status": 200,
+          "browser_headers": {
+            "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36",
+            "Accept-Language": "en-US,en;q=0.9",
+            "Sec-CH-UA-Mobile": "?0"
+          },
+          "forwarded_headers": {
+            "User-Agent": "ProfileStudy/Desktop",
+            "Accept-Language": "en-US",
+            "Sec-CH-UA-Mobile": "?0"
+          },
+          "browser_telemetry": null,
+          "forwarded_telemetry": null,
+          "upstream_body_sha256": "e84d93234596996b29a78c9735a5ee89d3e77e70470b028dfa768d3b46974b59"
+        },
+        {
+          "method": "POST",
+          "path": "/telemetry",
+          "status": 200,
+          "browser_headers": {
+            "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36",
+            "Accept-Language": "en-US,en;q=0.9",
+            "Sec-CH-UA-Mobile": "?0"
+          },
+          "forwarded_headers": {
+            "User-Agent": "ProfileStudy/Desktop",
+            "Accept-Language": "en-US",
+            "Sec-CH-UA-Mobile": "?0"
+          },
+          "browser_telemetry": {
+            "viewportWidth": 1200
+          },
+          "forwarded_telemetry": {
+            "viewportWidth": 1200
+          },
+          "upstream_body_sha256": "19cb9b5ff6f950ca5a9ce1681c286bbfbef664bd2c8ea26b32186dbfe7824613"
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "case": "user-agent",
+      "displayed": {
+        "greeting": "Hello",
+        "agent": "mobile",
+        "navigation": "expanded",
+        "layout": "wide"
+      },
+      "trace": [
+        {
+          "method": "GET",
+          "path": "/",
+          "status": 200,
+          "browser_headers": {
+            "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36",
+            "Accept-Language": "en-US,en;q=0.9",
+            "Sec-CH-UA-Mobile": "?0"
+          },
+          "forwarded_headers": {
+            "User-Agent": "ProfileStudy/Mobile",
+            "Accept-Language": "en-US",
+            "Sec-CH-UA-Mobile": "?0"
+          },
+          "browser_telemetry": null,
+          "forwarded_telemetry": null,
+          "upstream_body_sha256": "e84d93234596996b29a78c9735a5ee89d3e77e70470b028dfa768d3b46974b59"
+        },
+        {
+          "method": "POST",
+          "path": "/telemetry",
+          "status": 200,
+          "browser_headers": {
+            "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36",
+            "Accept-Language": "en-US,en;q=0.9",
+            "Sec-CH-UA-Mobile": "?0"
+          },
+          "forwarded_headers": {
+            "User-Agent": "ProfileStudy/Mobile",
+            "Accept-Language": "en-US",
+            "Sec-CH-UA-Mobile": "?0"
+          },
+          "browser_telemetry": {
+            "viewportWidth": 1200
+          },
+          "forwarded_telemetry": {
+            "viewportWidth": 1200
+          },
+          "upstream_body_sha256": "43d9bdd5cfe9eca11b9815fbf99df0990e5ef31f0ccd72ad7264cb88217649ef"
+        }
+      ]
+    }
+  ]
+}
