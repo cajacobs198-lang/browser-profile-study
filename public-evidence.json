@@ -1,0 +1,183 @@
+{
+  "target": "https://httpbingo.org/user-agent",
+  "captured_at_utc": "2026-12-15T23:12:05.932294+00:00",
+  "browser": "Google Chrome 159.0.8154.58",
+  "summary": {
+    "baseline": {
+      "count": 3,
+      "displayed": {
+        "user-agent": "ProfileStudy/Desktop"
+      }
+    },
+    "user-agent": {
+      "count": 3,
+      "displayed": {
+        "user-agent": "ProfileStudy/Mobile"
+      }
+    }
+  },
+  "samples": [
+    {
+      "round": 1,
+      "case": "baseline",
+      "displayed": {
+        "user-agent": "ProfileStudy/Desktop"
+      },
+      "trace": [
+        {
+          "method": "GET",
+          "path": "/user-agent",
+          "status": 200,
+          "browser_headers": {
+            "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36",
+            "Accept-Language": "en-US,en;q=0.9",
+            "Sec-CH-UA-Mobile": "?0"
+          },
+          "forwarded_headers": {
+            "User-Agent": "ProfileStudy/Desktop",
+            "Accept-Language": "en-US",
+            "Sec-CH-UA-Mobile": "?0"
+          },
+          "browser_telemetry": null,
+          "forwarded_telemetry": null,
+          "upstream_body_sha256": "7b89ff94fb7b99661fc3f9a5068bab40cca0736c132dac8fb52fce94367c5cd4"
+        }
+      ]
+    },
+    {
+      "round": 1,
+      "case": "user-agent",
+      "displayed": {
+        "user-agent": "ProfileStudy/Mobile"
+      },
+      "trace": [
+        {
+          "method": "GET",
+          "path": "/user-agent",
+          "status": 200,
+          "browser_headers": {
+            "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36",
+            "Accept-Language": "en-US,en;q=0.9",
+            "Sec-CH-UA-Mobile": "?0"
+          },
+          "forwarded_headers": {
+            "User-Agent": "ProfileStudy/Mobile",
+            "Accept-Language": "en-US",
+            "Sec-CH-UA-Mobile": "?0"
+          },
+          "browser_telemetry": null,
+          "forwarded_telemetry": null,
+          "upstream_body_sha256": "3cf6cbc1c0dea2d721c2e286580d301a7c428cced5b0bbbdd4a694321b894b9c"
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "case": "user-agent",
+      "displayed": {
+        "user-agent": "ProfileStudy/Mobile"
+      },
+      "trace": [
+        {
+          "method": "GET",
+          "path": "/user-agent",
+          "status": 200,
+          "browser_headers": {
+            "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36",
+            "Accept-Language": "en-US,en;q=0.9",
+            "Sec-CH-UA-Mobile": "?0"
+          },
+          "forwarded_headers": {
+            "User-Agent": "ProfileStudy/Mobile",
+            "Accept-Language": "en-US",
+            "Sec-CH-UA-Mobile": "?0"
+          },
+          "browser_telemetry": null,
+          "forwarded_telemetry": null,
+          "upstream_body_sha256": "3cf6cbc1c0dea2d721c2e286580d301a7c428cced5b0bbbdd4a694321b894b9c"
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "case": "baseline",
+      "displayed": {
+        "user-agent": "ProfileStudy/Desktop"
+      },
+      "trace": [
+        {
+          "method": "GET",
+          "path": "/user-agent",
+          "status": 200,
+          "browser_headers": {
+            "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36",
+            "Accept-Language": "en-US,en;q=0.9",
+            "Sec-CH-UA-Mobile": "?0"
+          },
+          "forwarded_headers": {
+            "User-Agent": "ProfileStudy/Desktop",
+            "Accept-Language": "en-US",
+            "Sec-CH-UA-Mobile": "?0"
+          },
+          "browser_telemetry": null,
+          "forwarded_telemetry": null,
+          "upstream_body_sha256": "7b89ff94fb7b99661fc3f9a5068bab40cca0736c132dac8fb52fce94367c5cd4"
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "case": "baseline",
+      "displayed": {
+        "user-agent": "ProfileStudy/Desktop"
+      },
+      "trace": [
+        {
+          "method": "GET",
+          "path": "/user-agent",
+          "status": 200,
+          "browser_headers": {
+            "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36",
+            "Accept-Language": "en-US,en;q=0.9",
+            "Sec-CH-UA-Mobile": "?0"
+          },
+          "forwarded_headers": {
+            "User-Agent": "ProfileStudy/Desktop",
+            "Accept-Language": "en-US",
+            "Sec-CH-UA-Mobile": "?0"
+          },
+          "browser_telemetry": null,
+          "forwarded_telemetry": null,
+          "upstream_body_sha256": "7b89ff94fb7b99661fc3f9a5068bab40cca0736c132dac8fb52fce94367c5cd4"
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "case": "user-agent",
+      "displayed": {
+        "user-agent": "ProfileStudy/Mobile"
+      },
+      "trace": [
+        {
+          "method": "GET",
+          "path": "/user-agent",
+          "status": 200,
+          "browser_headers": {
+            "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36",
+            "Accept-Language": "en-US,en;q=0.9",
+            "Sec-CH-UA-Mobile": "?0"
+          },
+          "forwarded_headers": {
+            "User-Agent": "ProfileStudy/Mobile",
+            "Accept-Language": "en-US",
+            "Sec-CH-UA-Mobile": "?0"
+          },
+          "browser_telemetry": null,
+          "forwarded_telemetry": null,
+          "upstream_body_sha256": "3cf6cbc1c0dea2d721c2e286580d301a7c428cced5b0bbbdd4a694321b894b9c"
+        }
+      ]
+    }
+  ]
+}
